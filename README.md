@@ -5,21 +5,21 @@ helping you to make the best possible sourdough bread at home.
 
 ![The book cover](book/cover/cover-page.jpg)
 
-Rather than providing recipes this book intends to provide a
+Rather than providing recipes, this book intends to provide a
 framework that enables you to bake bread in your respective
 environment. Every flour, every sourdough, and every home setup
 is different. This makes following recipes without background
-information so hard and a fail-prone endeavor. This book
+information difficult and prone to failure. This book
 intends to close that gap.
 
 ## Background
 
 4 years after launching the repositories [the-bread-code](https://github.com/hendricius/the-bread-code)
-and [pizza-dough](https://github.com/hendricius/pizza-dough) I
+and [pizza-dough](https://github.com/hendricius/pizza-dough), I
 created this project to merge the knowledge together. This
 project intends to go one step deeper into the workings of
-natural fermentation. At the same time as many scientific references
-as possible are provided.
+natural fermentation. At the same time, I provide as many scientific references
+as possible.
 
 ![A whole wheat sourdough bread](./book/images/whole-wheat-crumb.jpg)
 
@@ -100,7 +100,7 @@ We recommend using double-sided printing if your printer supports it.
 
 Head over to [https://www.the-sourdough-framework.com](https://www.the-sourdough-framework.com)
 
-To build the website make sure to have the ruby version installed specified in
+To build the website, make sure to have the ruby version installed specified in
 `website/.ruby-version`.
 
 ```console
@@ -108,7 +108,7 @@ cd book/
 make website
 ```
 
-Alternatively you can build the website directly with Docker:
+Alternatively, you can build the website directly with Docker:
 
 ```console
 make website
@@ -129,7 +129,7 @@ That's why I decided to open source my knowledge hoping
 that it will reach more people all over the world without
 budget constraints.
 
-If you would like to contribute with a small donation you can do so
+If you would like to contribute with a small donation, you can do so
 via my [ko-fi page.](https://breadco.de/book) Your donation will tremendously
 help me to cover costs related to running the-bread-code. It furthermore allows
 me to dedicate time to continuously update and improve this book.
